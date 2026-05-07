@@ -11,7 +11,7 @@ if [[ -z "$branch" ]]; then
 fi
 
 if ! git remote get-url origin >/dev/null 2>&1; then
-  git remote add origin "git@github.com:JYLiJY/Aging-LUAD-project.git"
+  git remote add origin "git@github.com:JYLiJY/Aging_LUAD_project.git"
 fi
 
 git add -A
