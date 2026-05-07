@@ -1,0 +1,41 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large source data and AnnData/HDF5 derivatives
+*.h5ad
+*.h5
+*.hdf5
+
+# Generated analysis intermediates.
+# Keep only a placeholder so the directory exists after clone.
+data/**
+!data/.gitkeep
+
+# Generated figures/reports.
+# Keep placeholders for the expected output layout.
+output/**
+!output/.gitkeep
+!output/pdf/
+output/pdf/**
+!output/pdf/.gitkeep
+
+# Local logs and temporary files
+*.log
+tmp/
+temp/
